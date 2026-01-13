@@ -86,6 +86,3 @@ This project demonstrates component-based UI creation without build tools like W
 
 * Styles layout, navbar, stats section, hero text, and image positioning
 
----
-
-Just tell me 👍
